@@ -32,4 +32,4 @@
 		  
   ```		  
   ## 参考
-    [NodeJS、NPM安装配置步骤(windows版本)](http://xiaoyaojones.blog.163.com/blog/static/28370125201351501113581/)
+    [NodeJS、NPM安装配置步骤(windows版本) ](http://xiaoyaojones.blog.163.com/blog/static/28370125201351501113581/)
