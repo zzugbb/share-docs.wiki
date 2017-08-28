@@ -31,5 +31,5 @@
      命令行进入node， 输入require('express') 显示express的信息  安装完成。
 		  
   ```		  
-  ## 参考
-    [NodeJS、NPM安装配置步骤(windows版本) ](http://xiaoyaojones.blog.163.com/blog/static/28370125201351501113581/)
+## 参考  
+[NodeJS、NPM安装配置步骤(windows版本)  ](http://xiaoyaojones.blog.163.com/blog/static/28370125201351501113581/)
