@@ -91,15 +91,15 @@ var obj = { key: 'value', }; // I don't care about IE8
 
 1. `解析器相关`
 
-    ![image](/uploads/9bcd2c60c5bcd429f632603f0ef98efd/image.png)
+    
 
     默认解析器为 `Espree`, 此处改为 `Babel-ESLint`,一个对Babel解析器的包装，使其能够与 ESLint 兼容。
 
-    ![image](/uploads/8b1aaa4062c0c35c37893625ec112b80/image.png)
+    
 
 2. `react 插件相关`
 
-    ![image](/uploads/4d83197395e9183a5d4a38ecc45fe9dc/image.png)
+    
 
     参考：[eslint-plugin-react](https://www.npmjs.com/package/eslint-plugin-react)
 
@@ -108,7 +108,7 @@ var obj = { key: 'value', }; // I don't care about IE8
 
 ## 示例
 
-* [配置示例react-koa](http://gitlab.xxt.cn/gaobingbing/react-koa/blob/master/eslintrc-readme.md)
+* [配置示例](https://github.com/zzugbb/react-demo/blob/master/react-demo1/.eslintrc)
 
 此示例，是自己配置的一个例子，若想统一团队规范，可根据团队规范要求从而来定制规则。形成统一规范。
 
