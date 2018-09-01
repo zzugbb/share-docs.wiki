@@ -91,15 +91,15 @@ var obj = { key: 'value', }; // I don't care about IE8
 
 1. `解析器相关`
 
-    
+    ![](https://github.com/zzugbb/share-docs/blob/master/resource/eslint1.png)
 
     默认解析器为 `Espree`, 此处改为 `Babel-ESLint`,一个对Babel解析器的包装，使其能够与 ESLint 兼容。
 
-    
+    ![](https://github.com/zzugbb/share-docs/blob/master/resource/eslint2.png)
 
 2. `react 插件相关`
 
-    
+    ![](https://github.com/zzugbb/share-docs/blob/master/resource/eslint3.png)
 
     参考：[eslint-plugin-react](https://www.npmjs.com/package/eslint-plugin-react)
 
