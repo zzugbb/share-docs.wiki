@@ -37,7 +37,7 @@ getLogger("参数") //追踪产生此日志的文件.
 log4js.configure(util.getConfig('log4jsConfig')); //设置配置项
 ```
 
-### 生产环境下的配置项
+### 配置项
 
 ```json
 "log4jsConfig": {
