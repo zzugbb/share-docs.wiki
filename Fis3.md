@@ -63,6 +63,11 @@ fis.media('pro').match('*.{gif,jpg,jpeg,png,ico,swf,ttf,js,css,json}',{
 __RESOURCE_MAP__
 ```
 
+## 常用命令
+
+```js
+fis3 release test -d ../c/d
+```
 
 ## 参考
 *[FIS3官网](http://fis.baidu.com/fis3/index.html)
