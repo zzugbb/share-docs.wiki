@@ -50,6 +50,9 @@
 * [post请求](post请求)
 * [跨域](跨域)
 
+## 算法
+* [JavaScript 算法与数据结构@github](https://github.com/trekhleb/javascript-algorithms/blob/master/README.zh-CN.md)
+
 
 ## 未分类
 
