@@ -62,4 +62,4 @@
 * [nginx搭建](nginx搭建)
 
 ## 展示
-* [nodeppt](nodeppt使用说明)
+* [nodeppt](nodeppt使用说明)-说明：部署之后，将md复制通过ppt查看效果
