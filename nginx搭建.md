@@ -17,3 +17,8 @@
     * 测试ng配置  `./nginx.exe -t`
     * reload配置 `./nginx.exe -s reload`
     * 关停ng     `./nginx.exe -s stop`
+
+
+
+* [nginx 常见正则匹配符号表示](https://www.cnblogs.com/netsa/p/6383094.html)
+* [nginx配置文件中$request_uri到底是指的url里哪部分](https://blog.csdn.net/HUXU981598436/article/details/81192081)
